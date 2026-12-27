@@ -6,11 +6,8 @@ A **pure-black (`#000000`)**, grayscale-only Visual Studio Code theme that prior
 
 **Current version:** `1.5.1` · **License:** MIT
 
-## Icon
-
-The black-and-gray `</>` logo is included as `assets/icon.png` and configured as the VS Code extension icon in `package.json`.
-
 ## Features
+<img width="1920" height="1047" alt="Screenshot_20261228_010913" src="https://github.com/user-attachments/assets/d2f9ac94-6db5-4737-8c29-8c671f159ee3" />
 
 - Pure-black VS Code UI surfaces: editor, tabs, sidebar, panels, terminal, menus, settings, command palette, hover, and IntelliSense.
 - Distinct grayscale contrast for **keywords, function declarations, function calls, types, numbers, strings, variables, and comments**.
@@ -18,7 +15,8 @@ The black-and-gray `</>` logo is included as `assets/icon.png` and configured as
 - Optional bold `TODO`, `FIXME`, `BUG`, `HACK` comments and executable `#!` shebang lines.
 - Monochrome IntelliSense, completion icons, parameter hints, and documentation popups.
 - Works with Python, C/C++, Java, JavaScript/TypeScript, and other languages that supply TextMate/semantic highlighting.
-- Fully opaque; no transparency or blur extensions required.
+<img width="409" height="93" alt="Screenshot_20261228_011325" src="https://github.com/user-attachments/assets/d03eec0e-7415-43ff-bbe0-84b08b5e10c1" />
+
 
 ## Install
 
