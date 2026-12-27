@@ -1,0 +1,67 @@
+{
+  "name": "blackout-monochrome",
+  "displayName": "Blackout Monochrome — Pure Black",
+  "description": "Pure black VS Code color theme with monochrome syntax, IntelliSense, shebangs, and individually emphasized TODO/FIXME/BUG/HACK markers.",
+  "version": "1.5.1",
+  "publisher": "localtheme",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "monochrome",
+    "grayscale",
+    "solid",
+    "opaque",
+    "black",
+    "IntelliSense",
+    "todo",
+    "shebang",
+    "python",
+    "cpp",
+    "java",
+    "oled",
+    "full black",
+    "pure black",
+    "modern ui",
+    "black sidebar",
+    "black title bar"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Blackout Monochrome",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blackout-monochrome-color-theme.json"
+      }
+    ],
+    "configuration": {
+      "title": "Blackout Monochrome",
+      "properties": {
+        "blackoutMonochrome.highlightTODO": {
+          "type": "boolean",
+          "default": true,
+          "description": "Emphasize only the TODO/FIXME/BUG/HACK marker in comments; leave the remaining comment text muted gray."
+        },
+        "blackoutMonochrome.highlightShebang": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show executable interpreter shebang lines in bold white in Blackout Monochrome themes."
+        }
+      }
+    }
+  },
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  }
+}
